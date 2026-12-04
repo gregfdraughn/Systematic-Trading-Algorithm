@@ -1,97 +1,28 @@
 {
-  "scan_date": "2026-12-03",
+  "scan_date": "2026-12-04",
   "scans": [
     {
-      "scan_time": "2026-12-03T16:31:23.238154+00:00",
+      "scan_time": "2026-12-04T16:31:24.308911+00:00",
       "sectors": {
         "QQQ": {
-          "rvol": 0.4986087087312928,
+          "rvol": 0.02254485486749679,
           "direction": null
         },
         "XLK": {
-          "rvol": 0.7664982439544622,
+          "rvol": 1.235683175232093,
           "direction": null
         },
         "XLF": {
-          "rvol": 0.00047667010879732364,
+          "rvol": 0.7902478133152835,
           "direction": null
         },
         "SOXX": {
-          "rvol": 2.002729133500114,
-          "direction": "bull"
+          "rvol": 14.282807731434385,
+          "direction": null
         }
       },
-      "best_sector": "SOXX",
-      "direction": "bull"
-    },
-    {
-      "scan_time": "2026-12-03T17:31:21.069212+00:00",
-      "sectors": {
-        "QQQ": {
-          "rvol": 0.4986087087312928,
-          "direction": null
-        },
-        "XLK": {
-          "rvol": 0.7664982439544622,
-          "direction": null
-        },
-        "XLF": {
-          "rvol": 0.00047667010879732364,
-          "direction": null
-        },
-        "SOXX": {
-          "rvol": 2.002729133500114,
-          "direction": "bull"
-        }
-      },
-      "best_sector": "SOXX",
-      "direction": "bull"
-    },
-    {
-      "scan_time": "2026-12-03T18:31:25.287068+00:00",
-      "sectors": {
-        "QQQ": {
-          "rvol": 0.4986087087312928,
-          "direction": null
-        },
-        "XLK": {
-          "rvol": 0.7664982439544622,
-          "direction": null
-        },
-        "XLF": {
-          "rvol": 0.00047667010879732364,
-          "direction": null
-        },
-        "SOXX": {
-          "rvol": 2.002729133500114,
-          "direction": "bull"
-        }
-      },
-      "best_sector": "SOXX",
-      "direction": "bull"
-    },
-    {
-      "scan_time": "2026-12-03T19:31:18.483542+00:00",
-      "sectors": {
-        "QQQ": {
-          "rvol": 0.4986087087312928,
-          "direction": null
-        },
-        "XLK": {
-          "rvol": 0.7664982439544622,
-          "direction": null
-        },
-        "XLF": {
-          "rvol": 0.00047667010879732364,
-          "direction": null
-        },
-        "SOXX": {
-          "rvol": 2.002729133500114,
-          "direction": "bull"
-        }
-      },
-      "best_sector": "SOXX",
-      "direction": "bull"
+      "best_sector": null,
+      "direction": null
     }
   ]
 }
