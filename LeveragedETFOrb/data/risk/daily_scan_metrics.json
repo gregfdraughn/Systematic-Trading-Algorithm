@@ -69,6 +69,29 @@
       },
       "best_sector": null,
       "direction": null
+    },
+    {
+      "scan_time": "2026-12-09T19:31:29.392600+00:00",
+      "sectors": {
+        "QQQ": {
+          "rvol": 1.4616350264291669,
+          "direction": null
+        },
+        "XLK": {
+          "rvol": 0.48462700657479724,
+          "direction": null
+        },
+        "XLF": {
+          "rvol": 0.0004802445405200328,
+          "direction": null
+        },
+        "SOXX": {
+          "rvol": 0.08652337502094536,
+          "direction": null
+        }
+      },
+      "best_sector": null,
+      "direction": null
     }
   ]
 }
