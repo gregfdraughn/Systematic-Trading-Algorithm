@@ -1,97 +1,28 @@
 {
-  "scan_date": "2026-12-09",
+  "scan_date": "2026-12-10",
   "scans": [
     {
-      "scan_time": "2026-12-09T16:31:29.431303+00:00",
+      "scan_time": "2026-12-10T16:31:28.238606+00:00",
       "sectors": {
         "QQQ": {
-          "rvol": 1.4616350264291669,
-          "direction": null
+          "rvol": 3.712381752818915,
+          "direction": "bear"
         },
         "XLK": {
-          "rvol": 0.48462700657479724,
+          "rvol": 0.8858923402014406,
           "direction": null
         },
         "XLF": {
-          "rvol": 0.0004802445405200328,
+          "rvol": 1.2085472858593838,
           "direction": null
         },
         "SOXX": {
-          "rvol": 0.08652337502094536,
+          "rvol": 0.23000818157025543,
           "direction": null
         }
       },
-      "best_sector": null,
-      "direction": null
-    },
-    {
-      "scan_time": "2026-12-09T17:31:28.210360+00:00",
-      "sectors": {
-        "QQQ": {
-          "rvol": 1.4616350264291669,
-          "direction": null
-        },
-        "XLK": {
-          "rvol": 0.48462700657479724,
-          "direction": null
-        },
-        "XLF": {
-          "rvol": 0.0004802445405200328,
-          "direction": null
-        },
-        "SOXX": {
-          "rvol": 0.08652337502094536,
-          "direction": null
-        }
-      },
-      "best_sector": null,
-      "direction": null
-    },
-    {
-      "scan_time": "2026-12-09T18:31:24.887735+00:00",
-      "sectors": {
-        "QQQ": {
-          "rvol": 1.4616350264291669,
-          "direction": null
-        },
-        "XLK": {
-          "rvol": 0.48462700657479724,
-          "direction": null
-        },
-        "XLF": {
-          "rvol": 0.0004802445405200328,
-          "direction": null
-        },
-        "SOXX": {
-          "rvol": 0.08652337502094536,
-          "direction": null
-        }
-      },
-      "best_sector": null,
-      "direction": null
-    },
-    {
-      "scan_time": "2026-12-09T19:31:29.392600+00:00",
-      "sectors": {
-        "QQQ": {
-          "rvol": 1.4616350264291669,
-          "direction": null
-        },
-        "XLK": {
-          "rvol": 0.48462700657479724,
-          "direction": null
-        },
-        "XLF": {
-          "rvol": 0.0004802445405200328,
-          "direction": null
-        },
-        "SOXX": {
-          "rvol": 0.08652337502094536,
-          "direction": null
-        }
-      },
-      "best_sector": null,
-      "direction": null
+      "best_sector": "QQQ",
+      "direction": "bear"
     }
   ]
 }
