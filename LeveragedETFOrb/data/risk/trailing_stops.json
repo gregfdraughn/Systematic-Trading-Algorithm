@@ -4,6 +4,7 @@
     "current_stop": 47.9416,
     "highest_price": 48.92,
     "qty": 524,
-    "entry_time": "2026-12-10T16:31:32.700241+00:00"
+    "entry_time": "2026-12-10T16:31:32.700241+00:00",
+    "extend_overnight": true
   }
 }
